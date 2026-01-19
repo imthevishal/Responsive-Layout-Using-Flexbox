@@ -1,0 +1,68 @@
+/* ---------- NAVBAR STYLING ---------- */
+
+.navbar {
+    display: flex;                 /* Enables flexbox */
+    justify-content: space-between; /* Space between logo and menu */
+    align-items: center;            /* Center items vertically */
+    padding: 15px 30px;
+    background: #222;
+    color: white;
+}
+
+.nav-links {
+    display: flex;                 /* Horizontal layout for menu */
+    gap: 20px;                     /* Spacing between items */
+    list-style: none;
+}
+
+/* ---------- CARD CONTAINER ---------- */
+
+.card-section {
+    display: flex;                 /* Creates flex container */
+    flex-wrap: wrap;               /* Allows cards to move to next line */
+    gap: 20px;                     /* Space between cards */
+    padding: 20px;
+    justify-content: center;       /* Center cards horizontally */
+}
+
+.card {
+    background: #f1f1f1;
+    padding: 30px;
+    width: 250px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ---------- SKILLS SECTION ---------- */
+
+.skills {
+    padding: 20px;
+}
+
+.skill-list {
+    display: flex;                 /* Turns skill list into flex row */
+    flex-wrap: wrap;               /* Wraps skills on small screens */
+    gap: 15px;                     /* Gap between skills */
+    margin-top: 10px;
+}
+
+.skill-list span {
+    background: #ddd;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+/* ---------- RESPONSIVE ADJUSTMENTS ---------- */
+
+@media (max-width: 600px) {
+    .nav-links {
+        flex-wrap: wrap;           /* Navbar items wrap on small screens */
+        gap: 10px;
+    }
+
+    .navbar {
+        flex-direction: column;    /* Stack logo + menu vertically */
+        text-align: center;
+    }
+}
