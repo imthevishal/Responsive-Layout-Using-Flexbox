@@ -1,7 +1,14 @@
+/* ---------- GLOBAL STYLES ---------- */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
 /* ---------- NAVBAR STYLING ---------- */
 
 .navbar {
-    display: flex;                 /* Enables flexbox */
+    display: flex;                  /* Enables flexbox */
     justify-content: space-between; /* Space between logo and menu */
     align-items: center;            /* Center items vertically */
     padding: 15px 30px;
@@ -9,20 +16,40 @@
     color: white;
 }
 
+.logo {
+    margin: 0;
+}
+
 .nav-links {
-    display: flex;                 /* Horizontal layout for menu */
-    gap: 20px;                     /* Spacing between items */
+    display: flex;                  /* Horizontal layout for menu */
+    gap: 20px;                      /* Spacing between items */
     list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* NEW: style links instead of li text */
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: block;
+}
+
+/* NEW: active page highlight */
+.nav-links li a.active {
+    background: #4CAF50;
+    border-radius: 5px;
 }
 
 /* ---------- CARD CONTAINER ---------- */
 
 .card-section {
-    display: flex;                 /* Creates flex container */
-    flex-wrap: wrap;               /* Allows cards to move to next line */
-    gap: 20px;                     /* Space between cards */
+    display: flex;                  /* Creates flex container */
+    flex-wrap: wrap;                /* Allows cards to move to next line */
+    gap: 20px;                      /* Space between cards */
     padding: 20px;
-    justify-content: center;       /* Center cards horizontally */
+    justify-content: center;        /* Center cards horizontally */
 }
 
 .card {
@@ -41,9 +68,9 @@
 }
 
 .skill-list {
-    display: flex;                 /* Turns skill list into flex row */
-    flex-wrap: wrap;               /* Wraps skills on small screens */
-    gap: 15px;                     /* Gap between skills */
+    display: flex;                  /* Turns skill list into flex row */
+    flex-wrap: wrap;                /* Wraps skills on small screens */
+    gap: 15px;                      /* Gap between skills */
     margin-top: 10px;
 }
 
@@ -53,16 +80,27 @@
     border-radius: 20px;
 }
 
+/* ---------- FOOTER ---------- */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
 /* ---------- RESPONSIVE ADJUSTMENTS ---------- */
 
 @media (max-width: 600px) {
     .nav-links {
-        flex-wrap: wrap;           /* Navbar items wrap on small screens */
+        flex-wrap: wrap;            /* Navbar items wrap on small screens */
         gap: 10px;
+        justify-content: center;
     }
 
     .navbar {
-        flex-direction: column;    /* Stack logo + menu vertically */
+        flex-direction: column;     /* Stack logo + menu vertically */
         text-align: center;
+        gap: 10px;
     }
 }
