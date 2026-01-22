@@ -1,106 +1,39 @@
-/* ---------- GLOBAL STYLES ---------- */
+/* ---------- CONTACT FORM STYLING ---------- */
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-}
-
-/* ---------- NAVBAR STYLING ---------- */
-
-.navbar {
-    display: flex;                  /* Enables flexbox */
-    justify-content: space-between; /* Space between logo and menu */
-    align-items: center;            /* Center items vertically */
-    padding: 15px 30px;
-    background: #222;
-    color: white;
-}
-
-.logo {
-    margin: 0;
-}
-
-.nav-links {
-    display: flex;                  /* Horizontal layout for menu */
-    gap: 20px;                      /* Spacing between items */
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-/* NEW: style links instead of li text */
-.nav-links li a {
-    color: white;
-    text-decoration: none;
-    padding: 8px 15px;
-    display: block;
-}
-
-/* NEW: active page highlight */
-.nav-links li a.active {
-    background: #4CAF50;
-    border-radius: 5px;
-}
-
-/* ---------- CARD CONTAINER ---------- */
-
-.card-section {
-    display: flex;                  /* Creates flex container */
-    flex-wrap: wrap;                /* Allows cards to move to next line */
-    gap: 20px;                      /* Space between cards */
+.contact-container {
     padding: 20px;
-    justify-content: center;        /* Center cards horizontally */
+    max-width: 600px;
+    margin: auto;
 }
 
-.card {
-    background: #f1f1f1;
-    padding: 30px;
-    width: 250px;
-    border-radius: 8px;
-    text-align: center;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
 
-/* ---------- SKILLS SECTION ---------- */
-
-.skills {
-    padding: 20px;
+.contact-form label {
+    font-weight: bold;
 }
 
-.skill-list {
-    display: flex;                  /* Turns skill list into flex row */
-    flex-wrap: wrap;                /* Wraps skills on small screens */
-    gap: 15px;                      /* Gap between skills */
-    margin-top: 10px;
-}
-
-.skill-list span {
-    background: #ddd;
-    padding: 10px 20px;
-    border-radius: 20px;
-}
-
-/* ---------- FOOTER ---------- */
-
-footer {
-    background: #222;
-    color: white;
-    text-align: center;
+.contact-form input,
+.contact-form textarea {
     padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 16px;
 }
 
-/* ---------- RESPONSIVE ADJUSTMENTS ---------- */
+.contact-form button {
+    padding: 12px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
-@media (max-width: 600px) {
-    .nav-links {
-        flex-wrap: wrap;            /* Navbar items wrap on small screens */
-        gap: 10px;
-        justify-content: center;
-    }
-
-    .navbar {
-        flex-direction: column;     /* Stack logo + menu vertically */
-        text-align: center;
-        gap: 10px;
-    }
+.contact-form button:hover {
+    background: #45a049;
 }

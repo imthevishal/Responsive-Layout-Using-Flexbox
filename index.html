@@ -4,42 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/style.css">
-    <title>Flexbox Responsive Layout</title>
+    <title>Contact</title>
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
     <nav class="navbar">
         <h2 class="logo">MyPortfolio</h2>
         <ul class="nav-links">
-            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="home.html">Home</a></li>
             <li><a href="skills.html">Skills</a></li>
             <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
         </ul>
     </nav>
 
-    <!-- Cards Section -->
-    <section class="card-section">
-        <div class="card">Card 1 Content</div>
-        <div class="card">Card 2 Content</div>
-        <div class="card">Card 3 Content</div>
-        <div class="card">Card 4 Content</div>
-    </section>
+    <main class="contact-container">
+        <h1>Contact Me</h1>
 
-    <!-- Skills Section -->
-    <section class="skills">
-        <h2>My Skills</h2>
-        <div class="skill-list">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>React</span>
-            <span>Python</span>
-            <span>Java</span>
-        </div>
-    </section>
+        <form class="contact-form">
+
+            <!-- Name -->
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required maxlength="40" placeholder="Enter your full name">
+
+            <!-- Email -->
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="example@gmail.com">
+
+            <!-- Phone -->
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                pattern="[0-9]{10}"
+                maxlength="10"
+                required
+                placeholder="10-digit number">
+
+            <!-- Message -->
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required maxlength="300" placeholder="Your message here..."></textarea>
+
+            <!-- Submit -->
+            <button type="submit">Submit</button>
+
+        </form>
+    </main>
 
     <footer>
         <p>© 2026 MyPortfolio</p>
